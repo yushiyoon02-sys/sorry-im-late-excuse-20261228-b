@@ -1,8 +1,8 @@
 # Sorry I'm Late — The One Line
 
-[![make.fun badge](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg?utm_source=github&utm_medium=readme&utm_campaign=badge)](https://make.fun/b/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=badge)
-[![make.fun rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=rank)](https://make.fun/b/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=rank)
-[![make.fun reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=reward)](https://make.fun/b/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=reward)
+[![make.fun · u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/yushiyoon02-sys/sorry-im-late-excuse-20261228-b/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/yushiyoon02-sys/sorry-im-late-excuse-20261228-b/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
 
 Repo: yushiyoon02-sys/sorry-im-late-excuse-20261228-b
 
@@ -16,4 +16,4 @@ node main.ts
 
 Tested locally with `node main.ts` — it prints the single apology line as expected.
 
-Entered on make.fun.
+Entered on [make.fun](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72).
